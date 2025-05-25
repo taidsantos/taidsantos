@@ -1,5 +1,5 @@
 <div align="center">
-  <img height="150" src="https://i.ibb.co/9rN3ZN0/12-3456-7890-3.png"  />
+  <img height="150" src="https://i.ibb.co/jk5yLvtn/Grey-and-Black-Simple-Marketing-Manager-Linked-In-Banner-1.png"  />
 </div>
 
 ###
@@ -8,7 +8,7 @@
   <a href="https://www.linkedin.com/in/tainadassantos/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
   </a>
-  <a href="santostainads@gmail.com" target="_blank">
+  <a href="tainasantosdev@outlook.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
   </a>
 </div>
@@ -29,7 +29,7 @@
 
 ###
 
-<p align="left">Sou uma paulistana apaixonada por tecnologia. <br><br>- 🔭 Atuo como analista de planejamento, onde realizo automações de processos via Python.<br>- 📚 Me formei em Sistemas de informação e estou me especializando em Banco de dados.<br>- ⚡No meu tempo livre gosto de ler e assistir filmes de terror e true crime.</p>
+<p align="left">Sou uma paulistana apaixonada por tecnologia. <br><br>- 🔭 Atuo como analista de planejamento, onde realizo automações de processos via Python.<br>- 📚 Me formei em Sistemas de informação, me especializei em Banco de dados.<br>- ⚡No meu tempo livre gosto de ler e assistir filmes de terror/true crime.</p>
 
 ###
 
