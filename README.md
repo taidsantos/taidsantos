@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://res.cloudinary.com/dtz0urit6/image/upload/q_auto,f_png/cloudinary-tools-uploads/eoex58avuq1s6rfl0zqa" alt="Banner Tainá Santos" width="75%" />
+  <img src="https://github.com/taidsantos/taidsantos/blob/main/banner%20git.png" alt="Banner Tainá Santos" width="75%" />
   
   <br /><br />
 
