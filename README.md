@@ -1,74 +1,45 @@
 <div align="center">
-  <img height="150" src="https://i.ibb.co/jk5yLvtn/Grey-and-Black-Simple-Marketing-Manager-Linked-In-Banner-1.png"  />
-</div>
+  <img src="https://res.cloudinary.com/dtz0urit6/image/upload/q_auto,f_png/cloudinary-tools-uploads/eoex58avuq1s6rfl0zqa" alt="Banner Tainá Santos" width="75%" />
+  
+  <br /><br />
 
-###
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/tainadassantos/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+  <a href="https://www.linkedin.com/in/tainadassantos" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-1E293B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="tainasantosdev@outlook.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
+  <a href="https://www.taisantos.dev" target="_blank">
+    <img src="https://img.shields.io/badge/Meu_Curriculo-334155?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfólio" />
   </a>
+  <a href="mailto:tainasantosdev@outlook.com">
+    <img src="https://img.shields.io/badge/E--mail-475569?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=taidsantos&label=Visitantes&color=334155&style=for-the-badge" alt="Visitantes" />
 </div>
 
-###
+<br />
+
+### Olá, eu sou a Tainá! 👋
+
+Especialista em **Analytics Engineering** e **Automação de Dados**, apaixonada por transformar processos manuais e dados brutos em pipelines resilientes e inteligência de negócio.
+
+* 🔭 **Atuação:** Desenvolvimento de automações em **Python**, extração de dados via APIs (como Genesys Cloud), orquestração de pipelines com **Apache Airflow** e modelagem analítica em ambientes **AWS** e **GCP**.
+* 🎓 **Formação:** Bacharel em Sistemas de Informação, Pós-graduada em Banco de Dados e cursando **MBA em Inteligência Artificial**.
+* 📚 **Fora do código:** Leitora assídua de suspense/true crime, fã de rock e entusiasta da cozinha (adoro experimentar receitas).
+
+---
+
+### 🛠️ Stack Tecnológica
+
+| Categoria | Tecnologias & Ferramentas |
+| :--- | :--- |
+| **Linguagens & Querying** | ![Python](https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL_Avançado-1E293B?style=flat-square&logo=postgresql&logoColor=white) |
+| **Orquestração & Engenharia** | ![Airflow](https://img.shields.io/badge/Apache_Airflow-334155?style=flat-square&logo=apache-airflow&logoColor=white) ![dbt](https://img.shields.io/badge/dbt-334155?style=flat-square&logo=dbt&logoColor=white) ![Git](https://img.shields.io/badge/Git-334155?style=flat-square&logo=git&logoColor=white) |
+| **Cloud & Data Warehouses** | ![AWS](https://img.shields.io/badge/AWS-475569?style=flat-square) ![GCP](https://img.shields.io/badge/GCP-475569?style=flat-square&logo=google-cloud&logoColor=white) ![BigQuery](https://img.shields.io/badge/BigQuery-475569?style=flat-square&logo=google-bigquery&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-475569?style=flat-square&logo=postgresql&logoColor=white) |
+| **BI & Visualização** | ![QuickSight](https://img.shields.io/badge/Amazon_QuickSight-64748B?style=flat-square&logo=amazon-aws&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-64748B?style=flat-square&logo=power-bi&logoColor=white) ![Looker](https://img.shields.io/badge/Looker_Studio-64748B?style=flat-square&logo=looker&logoColor=white) |
+
+---
+
+### 📊 Estatísticas & Atividade
 
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=taidsantos.taidsantos&"  />
+<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=taidsantos&theme=prussian&timezone=UTC&short_numbers=true&mode=weekly" alt="GitHub Streak" /></a>
 </div>
-
-###
-
-<h1 align="center">Olá, eu sou a Tai! 👋</h1>
-
-###
-
-<h3 align="left">👩‍💻  About Me</h3>
-
-###
-
-<p align="left">Sou uma paulistana apaixonada por tecnologia. <br><br>- 🔭 Atuo como analista de planejamento, onde realizo automações de processos via Python.<br>- 📚 Me formei em Sistemas de informação, me especializei em Banco de dados.<br>- ⚡No meu tempo livre gosto de ler e assistir filmes de terror/true crime.</p>
-
-###
-
-<h3 align="left">🛠 Language and tools</h3>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-line-wordmark.svg" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" height="40" alt="anaconda logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/confluence/confluence-original.svg" height="40" alt="confluence logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg" height="40" alt="grafana logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="40" alt="microsoftsqlserver logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" alt="numpy logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg" height="40" alt="sqlalchemy logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-</div>
-
-###
-
-<h3 align="left">🔥   My Stats :</h3>
-
-###
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=taidsantos&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
-
-###
